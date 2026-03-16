@@ -88,7 +88,20 @@ COLOR_SCALE = [COLOR_PRE, COLOR_POST]
 # SIDEBAR
 # =============================================================================
 with st.sidebar:
-    st.image("https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Sphygmomanometer%26Stethoscope.jpg/220px-Sphygmomanometer%26Stethoscope.jpg", width=200)
+    st.markdown(
+        """
+        <div style="text-align:center; margin-bottom:10px;">
+            <svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="60" cy="60" r="55" fill="#eaf4fb" stroke="#3182ce" stroke-width="3"/>
+                <path d="M60 30 C60 30, 40 50, 40 65 C40 76, 49 85, 60 85 C71 85, 80 76, 80 65 C80 50, 60 30, 60 30Z" fill="#e53e3e" opacity="0.85"/>
+                <rect x="56" y="42" width="8" height="28" rx="2" fill="#fff" opacity="0.9"/>
+                <rect x="46" y="52" width="28" height="8" rx="2" fill="#fff" opacity="0.9"/>
+                <text x="60" y="105" text-anchor="middle" font-size="11" fill="#3182ce" font-weight="bold" font-family="Arial">BP Monitor</text>
+            </svg>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
     st.markdown("## 📊 Dashboard Controls")
     st.markdown("---")
 
