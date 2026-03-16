@@ -1,0 +1,37 @@
+# ElevenLabs / Voice
+elevenlab_sample.py
+generate_music.py
+
+# Video promo
+video-promo/
+
+# JSON style descriptions
+json_desc/
+
+# LinkedIn post
+linkedin_post_phd.md
+
+# Environment / secrets
+.env
+*.env
+
+# Gallery
+gallery.html
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
